@@ -1,0 +1,240 @@
+.reminders-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.reminders-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.reminders-header h1 {
+  font-size: 2rem;
+  background: linear-gradient(135deg, var(--primary-color), #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.reminder-form {
+  background-color: var(--light-secondary);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.dark .reminder-form {
+  background-color: var(--dark-secondary);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.dark .form-group input,
+.dark .form-group select {
+  background-color: var(--dark-bg);
+  border-color: #444;
+  color: white;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.submit-button {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  margin-right: 1rem;
+}
+
+.submit-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.cancel-button {
+  padding: 0.75rem 1.5rem;
+  background-color: transparent;
+  color: var(--light-text);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.dark .cancel-button {
+  color: var(--dark-text);
+  border-color: #444;
+}
+
+.cancel-button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark .cancel-button:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.reminders-list {
+  margin-top: 3rem;
+}
+
+.reminders-list h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--light-text);
+  text-align: center;
+}
+
+.dark .reminders-list h2 {
+  color: var(--dark-text);
+}
+
+.date-group {
+  margin-bottom: 2rem;
+}
+
+.date-header {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #ddd;
+  color: var(--light-text);
+}
+
+.dark .date-header {
+  border-bottom-color: #444;
+  color: var(--dark-text);
+}
+
+.reminder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--light-secondary);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid transparent;
+}
+
+.dark .reminder-item {
+  background-color: var(--dark-secondary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.reminder-item:hover {
+  transform: translateX(4px);
+}
+
+.priority-high {
+  border-left-color: var(--danger-color);
+}
+
+.priority-medium {
+  border-left-color: var(--warning-color);
+}
+
+.priority-low {
+  border-left-color: var(--success-color);
+}
+
+.reminder-content {
+  flex: 1;
+}
+
+.reminder-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.reminder-time {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.dark .reminder-time {
+  color: #aaa;
+}
+
+.reminder-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.reminder-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  opacity: 0.7;
+}
+
+.reminder-actions button:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.edit-button:hover {
+  color: var(--primary-color);
+}
+
+.delete-button:hover {
+  color: var(--danger-color);
+}
+
+.duplicate-button:hover {
+  color: var(--warning-color);
+}
+
+.no-reminders {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  background-color: var(--light-secondary);
+  border-radius: 8px;
+}
+
+.dark .no-reminders {
+  background-color: var(--dark-secondary);
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+} 

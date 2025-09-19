@@ -1,0 +1,281 @@
+.focus-mode-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.focus-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.current-task-panel,
+.pomodoro-timer,
+.ambient-sounds,
+.task-selection {
+  background-color: var(--light-secondary);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.dark .current-task-panel,
+.dark .pomodoro-timer,
+.dark .ambient-sounds,
+.dark .task-selection {
+  background-color: var(--dark-secondary);
+}
+
+.current-task-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.current-task h2,
+.no-task h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.current-task h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: var(--light-bg);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.dark .current-task h3 {
+  background-color: var(--dark-bg);
+}
+
+.complete-button {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--success-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.complete-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.no-task {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.pomodoro-timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.session-type {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.timer-display {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-family: monospace;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 1rem;
+}
+
+.start-button,
+.pause-button,
+.reset-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-button {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.pause-button {
+  background-color: var(--warning-color);
+  color: white;
+}
+
+.reset-button {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.start-button:hover,
+.pause-button:hover,
+.reset-button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.ambient-sounds {
+  grid-column: span 2;
+}
+
+.ambient-sounds h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.sound-options {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.sound-button {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dark .sound-button {
+  border-color: #444;
+}
+
+.sound-button.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.task-selection {
+  margin-top: 2rem;
+}
+
+.task-selection h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.task-list-focus {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.task-item-focus {
+  padding: 1rem;
+  background-color: var(--light-bg);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dark .task-item-focus {
+  background-color: var(--dark-bg);
+}
+
+.task-item-focus:hover {
+  transform: translateX(4px);
+  background-color: rgba(0, 122, 255, 0.1);
+}
+
+.dark .task-item-focus:hover {
+  background-color: rgba(0, 122, 255, 0.2);
+}
+
+.task-item-focus.active {
+  border-left: 4px solid var(--primary-color);
+  background-color: rgba(0, 122, 255, 0.1);
+}
+
+.dark .task-item-focus.active {
+  background-color: rgba(0, 122, 255, 0.2);
+}
+
+.no-tasks-message {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
+
+.dark .no-tasks-message {
+  color: #aaa;
+}
+
+.timer-settings {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.timer-settings label {
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: var(--light-text);
+}
+.dark .timer-settings label {
+  color: var(--dark-text);
+}
+.timer-settings input[type="number"] {
+  width: 60px;
+  margin-left: 8px;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background-color: var(--light-bg);
+  color: var(--light-text);
+  font-size: 1rem;
+  font-weight: 500;
+  transition: border 0.2s, box-shadow 0.2s;
+  outline: none;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+.dark .timer-settings input[type="number"] {
+  background-color: var(--dark-bg);
+  color: var(--dark-text);
+  border: 1px solid #444;
+}
+.timer-settings input[type="number"]:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(0,122,255,0.15);
+}
+.timer-settings input[type="number"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .focus-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .ambient-sounds {
+    grid-column: span 1;
+  }
+  
+  .sound-options {
+    flex-wrap: wrap;
+  }
+} 

@@ -1,0 +1,200 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: var(--light-bg);
+  color: var(--light-text);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px;
+  animation: modalSlideIn 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal.dark {
+  background-color: var(--dark-secondary);
+  color: var(--dark-text);
+}
+
+.modal h2 {
+  margin-bottom: 1.5rem;
+}
+
+.modal input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.modal.dark input {
+  background-color: var(--dark-bg);
+  border-color: #444;
+  color: white;
+}
+
+.voice-modal {
+  text-align: center;
+}
+
+.voice-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+
+.voice-button {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.voice-button.listening {
+  animation: pulse 1.5s infinite;
+  background-color: var(--danger-color);
+}
+
+.status-message {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.dark .status-message {
+  color: #fff;
+}
+
+.transcript {
+  background-color: var(--light-secondary);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.dark .transcript {
+  background-color: var(--dark-bg);
+}
+
+.transcript-text {
+  margin-top: 0.5rem;
+  font-weight: 500;
+  color: var(--primary-color);
+}
+
+.dark .transcript-text {
+  color: #fff;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.modal-actions button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.modal-actions button:first-child {
+  background-color: transparent;
+  border: 1px solid currentColor;
+}
+
+.modal-actions button:last-child {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.stats-modal {
+  max-width: 800px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.stat-card {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal.dark .stat-card {
+  background-color: #1a1a1a;
+}
+
+.stat-icon {
+  font-size: 24px;
+}
+
+.stat-info h3 {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.modal.dark .stat-info h3 {
+  color: #999;
+}
+
+.stat-count {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--stat-color);
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+} 
